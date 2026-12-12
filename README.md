@@ -7,7 +7,7 @@
 
 ## 설치
 
-**Windows**: [Changjakblog-Setup-2.0.0.exe](https://github.com/ckgod/blog-ai-writer-releases/releases/download/app-v2.0.0/Changjakblog-Setup-2.0.0.exe) 를 받아 실행합니다.
+**Windows**: [Changjakblog-Setup-2.0.1.exe](https://github.com/ckgod/blog-ai-writer-releases/releases/download/app-v2.0.1/Changjakblog-Setup-2.0.1.exe) 를 받아 실행합니다.
 설치가 끝나면 창작블이 저절로 켜지고, 바탕 화면에 '창작블' 바로 가기가 생깁니다.
 "Windows의 PC 보호" 창이 뜨면 [추가 정보] → [실행] 을 누릅니다.
 
