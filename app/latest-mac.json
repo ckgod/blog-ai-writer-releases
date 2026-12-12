@@ -1,17 +1,17 @@
 {
- "version": "2.0.0",
+ "version": "2.0.1",
  "minMac": 12,
- "releaseDate": "2026-12-11T08:32:32.431Z",
+ "releaseDate": "2026-12-12T00:45:29.702Z",
  "files": {
   "arm64": {
-   "url": "https://github.com/ckgod/blog-ai-writer-releases/releases/download/app-v2.0.0/Changjakblog-mac-arm64-2.0.0.zip",
-   "sha512": "y8j1i6G5M7N15g/sJzNi/reOW5WZ9IvxuGuvoi9kPCsyiDA/C43Xaw7qdI0g92wWVbKXGeA7oJ1gBQ0D9kEfxA==",
-   "size": 119078718
+   "url": "https://github.com/ckgod/blog-ai-writer-releases/releases/download/app-v2.0.1/Changjakblog-mac-arm64-2.0.1.zip",
+   "sha512": "yMOaJF7taModKmahYxX8El6/5oZyq/FnqT60rUX8E6FPcHKpbNiQJgbE6Mb94hhWXi6cUhB/X/FQopjJ3uddYg==",
+   "size": 119080403
   },
   "x64": {
-   "url": "https://github.com/ckgod/blog-ai-writer-releases/releases/download/app-v2.0.0/Changjakblog-mac-x64-2.0.0.zip",
-   "sha512": "pJ73bjwStQCxbIgQJ2uDgsF1h6e9wvbaSTJWZPnubnolu9BrFin81hNCTa1h/pldcMjF0I+kmrShAsdVWfQoSg==",
-   "size": 126609063
+   "url": "https://github.com/ckgod/blog-ai-writer-releases/releases/download/app-v2.0.1/Changjakblog-mac-x64-2.0.1.zip",
+   "sha512": "xsaEVFzygxpd0sPTpPLv+3LP9vaamXHL+1aJXBzPgz4ib/UGVFlxHxq0XVvqGQwi4l8/B51pUxVVnyz6nRzsQQ==",
+   "size": 126610730
   }
  }
 }
