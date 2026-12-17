@@ -1,8 +1,8 @@
-version: 2.0.4
+version: 2.0.5
 files:
-  - url: https://github.com/ckgod/blog-ai-writer-releases/releases/download/app-v2.0.4/Changjakblog-Setup-2.0.4.exe
-    sha512: LpiHfU5jB54zUt1t6gQ87Tw5LqJ+gn3Ln9wR6whZgMspJ9+CF2lHN0XCtBFOMxhNHh/lVLhBWbL9TJcO0WKZgQ==
-    size: 123675218
-path: https://github.com/ckgod/blog-ai-writer-releases/releases/download/app-v2.0.4/Changjakblog-Setup-2.0.4.exe
-sha512: LpiHfU5jB54zUt1t6gQ87Tw5LqJ+gn3Ln9wR6whZgMspJ9+CF2lHN0XCtBFOMxhNHh/lVLhBWbL9TJcO0WKZgQ==
-releaseDate: '2026-12-17T01:01:09.054Z'
+  - url: https://github.com/ckgod/blog-ai-writer-releases/releases/download/app-v2.0.5/Changjakblog-Setup-2.0.5.exe
+    sha512: V0H5O9/SUnSBzNs3bCPCWPy4IOO2zwWFPez7YphOglPlpoPzBwuqAkOUgh4w8AD0z8Zo0XU7I+/qbP751f96Kw==
+    size: 123676613
+path: https://github.com/ckgod/blog-ai-writer-releases/releases/download/app-v2.0.5/Changjakblog-Setup-2.0.5.exe
+sha512: V0H5O9/SUnSBzNs3bCPCWPy4IOO2zwWFPez7YphOglPlpoPzBwuqAkOUgh4w8AD0z8Zo0XU7I+/qbP751f96Kw==
+releaseDate: '2026-12-17T07:40:25.878Z'
